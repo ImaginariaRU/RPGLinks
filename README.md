@@ -286,6 +286,7 @@
 
 - [Генератор подписи из GM Badges](https://toolkit.imaginaria.ru/tools/gmbadges/)
 - [Генератор имён](http://rpg.wintersky.ru/namegen/)
+- [Quarry](https://thestoryshack.com/writer/) — конструктор генераторов для случайных встреч и персонажей (на английском языке)
 
 # Архивы
 
